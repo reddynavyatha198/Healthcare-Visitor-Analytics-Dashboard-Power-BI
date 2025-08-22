@@ -83,8 +83,8 @@ The healthcare dataset includes features like Date, ID, Gender, Age, Race, Momen
 
    - **Admin Flag Distribution:** **50.04%** of visitors are fully registered patients, while **49.96%** are either visitors or individuals not registered for treatment. This indicates a significant portion of the hospital's traffic consists of non-registered individuals.
 
-![](https://github.com/gopiashokan/Healthcare-Data-Analysis-using-PowerBI/blob/main/Dashboard/Healthcare_Dashboard_1.JPG)
-![](https://github.com/gopiashokan/Healthcare-Data-Analysis-using-PowerBI/blob/main/Dashboard/Healthcare_Dashboard_2.JPG)
+![](https://github.com/reddynavyatha198/Healthcare-Visitor-Analytics-Dashboard-Power-BI/blob/main/Healthcare_Dashboard_1.JPG)
+![](https://github.com/reddynavyatha198/Healthcare-Visitor-Analytics-Dashboard-Power-BI/blob/main/Healthcare_Dashboard_2.JPG)
 
 <br />
 
@@ -94,15 +94,11 @@ Contributions to this project are welcome! If you encounter any issues or have s
 
 <br />
 
-**License**
-
-This project is licensed under the MIT License. Please review the LICENSE file for more details.
-
-<br />
 
 **Contact**
 
 📧 Email: reddynavyatha198@gmail.com 
+
 
 
 
